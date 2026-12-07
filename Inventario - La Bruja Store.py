@@ -1,8 +1,8 @@
-
 """
 LA BRUJA STORE S.R.L. - CONTROL DE INVENTARIO
 Fundamentos de Programación 2 - Trabajo Final - Grupo 6
 """
+
 from abc import ABC, abstractmethod
 from builtins import len, round
 from datetime import date   # Luis Santa Cruz - Comando adicional agregado para las fechas
