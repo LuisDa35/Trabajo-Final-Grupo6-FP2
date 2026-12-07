@@ -16,7 +16,7 @@ ESTADO_CRITICO = "CRÍTICO"                   # RN-02: estados del stock
 ESTADO_BAJO = "BAJO"
 ESTADO_OPTIMO = "ÓPTIMO"
 
-MOV_ENTRADA = "ENTRADA"                      # RN-06: tipos de movimiento del kardex
+MOV_ENTRADA = "ENTRADA"                      # RN-06: tipos del movimiento del Kardex
 MOV_SALIDA = "SALIDA"
 MOV_AJUSTE = "AJUSTE"
 
